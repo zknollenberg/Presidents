@@ -9,7 +9,7 @@
 **Book Number:** #[BOOK NUMBER]
 **Title:** The Presidents for Little Patriots #[BOOK NUMBER]: [PRESIDENT NAME]
 **Subtitle:** [SUBTITLE — e.g., "First President of the United States" or "The President Who..." — keep under 8 words]
-**Author:** Z. C. Knollenberg
+**Author:** Nolan Berg
 **Target Audience:** Ages 4–6
 **Platform:** Amazon KDP, premium color paperback, 8.5 x 8.5 inches, 24 pages
 **Manuscript Draft Version:** [v1.0 / v1.1 / FINAL]
@@ -118,7 +118,7 @@
 **#[BOOK NUMBER]: [PRESIDENT NAME]**
 *[SUBTITLE]*
 
-*by Z. C. Knollenberg*
+*by Nolan Berg*
 
 **Illustration note:** Small, charming vignette illustration — a single symbolic object associated with this president (e.g., a hat, a document, a tool, a book). Centered on the page. Soft background wash in patriotic palette.
 
@@ -126,7 +126,7 @@
 
 ### PAGE 4 — COPYRIGHT AND DEDICATION
 
-*Copyright © [YEAR] Z. C. Knollenberg. All rights reserved.*
+*Copyright © [YEAR] Nolan Berg. All rights reserved.*
 *Published by [IMPRINT NAME / KDP Self-Publishing]*
 *Illustrations by [ILLUSTRATOR NAME OR "To Be Credited"]*
 *First Edition*
@@ -300,7 +300,7 @@
 
 [BOOK TITLE] introduces young readers to [PRESIDENT NAME], the [ORDINAL] President of the United States. In simple words and vivid pictures, this book shares the story of [ONE-LINE SUMMARY OF WHAT THE PRESIDENT DID / STOOD FOR]. Perfect for ages 4–6, this book makes history feel warm, real, and worth knowing.
 
-*Part of The Presidents for Little Patriots series by Z. C. Knollenberg.*
+*Part of The Presidents for Little Patriots series by Nolan Berg.*
 
 **[TAGLINE — short, memorable, 8 words or fewer]:**
 *[TAGLINE — e.g., "Big history for little patriots." or "Every president. Every child. Every story."]*

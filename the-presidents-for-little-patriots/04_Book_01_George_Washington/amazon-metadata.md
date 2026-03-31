@@ -11,7 +11,7 @@
 | **Subtitle** | Our First and Bravest Leader |
 | **Series Name** | The Presidents for Little Patriots |
 | **Series Number** | Book 1 |
-| **Author** | Z. C. Knollenberg |
+| **Author** | Nolan Berg |
 | **Trim Size** | 8.5 x 8.5 inches |
 | **Page Count** | 24 |
 | **Interior** | Premium Full Color |
@@ -92,7 +92,7 @@ Perfect for:
 
 ## SHORT AUTHOR BIO — Z. C. KNOLLENBERG
 
-Z. C. Knollenberg writes books for young readers who are just beginning to discover the world around them — and the history that shaped it. Passionate about making American history accessible, joyful, and honest for the youngest citizens, Knollenberg created *The Presidents for Little Patriots* series to give every child a front-row seat to the stories that built a nation. Each book in the series is carefully fact-checked and written with the belief that great history, told simply, can spark a curiosity that lasts a lifetime.
+Nolan Berg writes books for young readers who are just beginning to discover the world around them — and the history that shaped it. Passionate about making American history accessible, joyful, and honest for the youngest citizens, Knollenberg created *The Presidents for Little Patriots* series to give every child a front-row seat to the stories that built a nation. Each book in the series is carefully fact-checked and written with the belief that great history, told simply, can spark a curiosity that lasts a lifetime.
 
 ---
 

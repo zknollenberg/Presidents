@@ -3,7 +3,7 @@
 
 **Series:** The Presidents for Little Patriots
 **Book Number:** 1
-**Author:** Z. C. Knollenberg
+**Author:** Nolan Berg
 **Audience:** Ages 4–6
 **Platform:** Amazon KDP, premium color paperback, 8.5x8.5 inches, 24 pages
 **Exact Title:** The Presidents for Little Patriots #1: George Washington

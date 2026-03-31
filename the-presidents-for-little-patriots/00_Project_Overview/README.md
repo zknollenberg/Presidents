@@ -1,6 +1,6 @@
 # The Presidents for Little Patriots — Project README
 
-**Author:** Z. C. Knollenberg
+**Author:** Nolan Berg
 **Series:** The Presidents for Little Patriots
 **Format:** Amazon KDP premium color paperback, 8.5 x 8.5 inches, 24 pages
 **Audience:** Ages 4–6

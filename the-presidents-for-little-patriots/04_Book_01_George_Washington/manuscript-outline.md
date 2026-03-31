@@ -1,6 +1,6 @@
 # The Presidents for Little Patriots #1: George Washington
 ## Manuscript Outline — 24-Page Picture Book
-**Author:** Z. C. Knollenberg
+**Author:** Nolan Berg
 **Series:** The Presidents for Little Patriots
 **Audience:** Ages 4–6
 **Trim:** 8.5 x 8.5 inches, premium color paperback, Amazon KDP
@@ -42,7 +42,7 @@
 
 **What happens:** The full title, author name, and series name appear. A single illustration anchors the page with a sense of beginning.
 
-**Key text idea:** "The Presidents for Little Patriots #1: George Washington" by Z. C. Knollenberg.
+**Key text idea:** "The Presidents for Little Patriots #1: George Washington" by Nolan Berg.
 
 **Illustration concept:** A small vignette of young George Washington outdoors — perhaps looking out over the Virginia countryside from a hillside — conveying a sense of a life about to unfold.
 
@@ -55,7 +55,7 @@
 
 **What happens:** Copyright information on the top half; a warm, personal dedication from the author on the lower half. Not illustrated with a scene — perhaps a small decorative element.
 
-**Key text idea:** Dedication from Z. C. Knollenberg to the young readers and the families who read aloud together.
+**Key text idea:** Dedication from Nolan Berg to the young readers and the families who read aloud together.
 
 **Illustration concept:** A small decorative motif — a sprig of leaves, a single star, or a quill pen — centered beneath the dedication text.
 
